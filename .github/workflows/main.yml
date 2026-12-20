@@ -1,6 +1,9 @@
 
 name: ML Ops CI Pipeline
 
+# yml = ant markab language
+# to use instraction to gihub file
+
 on:
   push:
     branches: [main]
